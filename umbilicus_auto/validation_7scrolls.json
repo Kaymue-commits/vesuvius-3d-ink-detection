@@ -1,0 +1,328 @@
+{
+ "method": {
+  "level": 5,
+  "scale": 32.0,
+  "z_step_level": 2,
+  "slab_half": 1,
+  "mask_threshold": 0,
+  "min_mask_pixels": 30,
+  "dt_power": 2,
+  "smooth_sigma_samples": 4.0,
+  "method": "dt2_weighted_centroid_z_gaussian"
+ },
+ "selection_note": "Best fully evaluated single frozen pure-CT baseline: dt^2-weighted centroid. Mean reserved-third sign agreement across 7 official scrolls compared with unweighted centroid.",
+ "sign_metric": "Foreground pixels (img>0 and gradient magnitude above slice median) on 24 L5 slices across reserved third [floor(2Z/3), Z); agreement of sign(dot(grad, p - u(z))) between official and auto umbilicus.",
+ "scrolls": [
+  {
+   "scroll": "PHerc0125",
+   "voxel_um": 9.362,
+   "shape_zyx": [
+    20840,
+    8387,
+    8387
+   ],
+   "reserved_z": [
+    13893,
+    20840
+   ],
+   "reserved_third_at_official_control_points": {
+    "median_vox": 326.4,
+    "p90_vox": 618.6,
+    "max_vox": 712.0,
+    "median_mm": 3.056,
+    "p90_mm": 5.791,
+    "max_mm": 6.666,
+    "n": 36
+   },
+   "reserved_third_dense_32vox": {
+    "median_vox": 324.3,
+    "p90_vox": 619.9,
+    "max_vox": 713.2,
+    "median_mm": 3.036,
+    "p90_mm": 5.803,
+    "max_mm": 6.677,
+    "n": 218
+   },
+   "whole_scroll_at_official_control_points": {
+    "median_vox": 320.7,
+    "p90_vox": 681.0,
+    "max_vox": 772.9,
+    "median_mm": 3.003,
+    "p90_mm": 6.375,
+    "max_mm": 7.236,
+    "n": 83
+   },
+   "reserved_third_normal_sign_agreement_pct": 97.02,
+   "sign_agreement_pixels": 57103,
+   "predicted_json": "PHerc0125.json",
+   "predicted_control_points": 326
+  },
+  {
+   "scroll": "PHerc0211",
+   "voxel_um": 9.362,
+   "shape_zyx": [
+    19416,
+    7948,
+    7948
+   ],
+   "reserved_z": [
+    12944,
+    19416
+   ],
+   "reserved_third_at_official_control_points": {
+    "median_vox": 711.5,
+    "p90_vox": 1076.2,
+    "max_vox": 1137.7,
+    "median_mm": 6.661,
+    "p90_mm": 10.075,
+    "max_mm": 10.651,
+    "n": 20
+   },
+   "reserved_third_dense_32vox": {
+    "median_vox": 693.4,
+    "p90_vox": 1067.3,
+    "max_vox": 1265.8,
+    "median_mm": 6.491,
+    "p90_mm": 9.992,
+    "max_mm": 11.851,
+    "n": 203
+   },
+   "whole_scroll_at_official_control_points": {
+    "median_vox": 310.9,
+    "p90_vox": 1065.9,
+    "max_vox": 1340.8,
+    "median_mm": 2.911,
+    "p90_mm": 9.979,
+    "max_mm": 12.553,
+    "n": 87
+   },
+   "reserved_third_normal_sign_agreement_pct": 90.88,
+   "sign_agreement_pixels": 61501,
+   "predicted_json": "PHerc0211.json",
+   "predicted_control_points": 304
+  },
+  {
+   "scroll": "PHerc0358",
+   "voxel_um": 9.362,
+   "shape_zyx": [
+    14744,
+    7783,
+    7783
+   ],
+   "reserved_z": [
+    9829,
+    14744
+   ],
+   "reserved_third_at_official_control_points": {
+    "median_vox": 971.5,
+    "p90_vox": 1336.1,
+    "max_vox": 1406.2,
+    "median_mm": 9.095,
+    "p90_mm": 12.509,
+    "max_mm": 13.165,
+    "n": 27
+   },
+   "reserved_third_dense_32vox": {
+    "median_vox": 1031.4,
+    "p90_vox": 2057.7,
+    "max_vox": 2719.2,
+    "median_mm": 9.656,
+    "p90_mm": 19.264,
+    "max_mm": 25.458,
+    "n": 154
+   },
+   "whole_scroll_at_official_control_points": {
+    "median_vox": 652.1,
+    "p90_vox": 1167.2,
+    "max_vox": 1630.9,
+    "median_mm": 6.105,
+    "p90_mm": 10.928,
+    "max_mm": 15.269,
+    "n": 76
+   },
+   "reserved_third_normal_sign_agreement_pct": 86.03,
+   "sign_agreement_pixels": 55184,
+   "predicted_json": "PHerc0358.json",
+   "predicted_control_points": 231
+  },
+  {
+   "scroll": "PHerc0800",
+   "voxel_um": 8.64,
+   "shape_zyx": [
+    24298,
+    9867,
+    9867
+   ],
+   "reserved_z": [
+    16198,
+    24298
+   ],
+   "reserved_third_at_official_control_points": {
+    "median_vox": 976.8,
+    "p90_vox": 1775.5,
+    "max_vox": 2509.4,
+    "median_mm": 8.44,
+    "p90_mm": 15.34,
+    "max_mm": 21.681,
+    "n": 48
+   },
+   "reserved_third_dense_32vox": {
+    "median_vox": 1014.2,
+    "p90_vox": 2077.7,
+    "max_vox": 2517.4,
+    "median_mm": 8.763,
+    "p90_mm": 17.952,
+    "max_mm": 21.751,
+    "n": 254
+   },
+   "whole_scroll_at_official_control_points": {
+    "median_vox": 767.4,
+    "p90_vox": 1262.9,
+    "max_vox": 2509.4,
+    "median_mm": 6.631,
+    "p90_mm": 10.911,
+    "max_mm": 21.681,
+    "n": 151
+   },
+   "reserved_third_normal_sign_agreement_pct": 90.0,
+   "sign_agreement_pixels": 97321,
+   "predicted_json": "PHerc0800.json",
+   "predicted_control_points": 380
+  },
+  {
+   "scroll": "PHerc0813",
+   "voxel_um": 9.362,
+   "shape_zyx": [
+    16993,
+    7947,
+    7947
+   ],
+   "reserved_z": [
+    11328,
+    16993
+   ],
+   "reserved_third_at_official_control_points": {
+    "median_vox": 538.8,
+    "p90_vox": 940.7,
+    "max_vox": 1449.8,
+    "median_mm": 5.044,
+    "p90_mm": 8.806,
+    "max_mm": 13.573,
+    "n": 49
+   },
+   "reserved_third_dense_32vox": {
+    "median_vox": 558.5,
+    "p90_vox": 1112.8,
+    "max_vox": 1490.2,
+    "median_mm": 5.229,
+    "p90_mm": 10.418,
+    "max_mm": 13.951,
+    "n": 178
+   },
+   "whole_scroll_at_official_control_points": {
+    "median_vox": 769.5,
+    "p90_vox": 1288.6,
+    "max_vox": 2570.3,
+    "median_mm": 7.204,
+    "p90_mm": 12.064,
+    "max_mm": 24.063,
+    "n": 141
+   },
+   "reserved_third_normal_sign_agreement_pct": 93.93,
+   "sign_agreement_pixels": 60584,
+   "predicted_json": "PHerc0813.json",
+   "predicted_control_points": 266
+  },
+  {
+   "scroll": "PHerc0826",
+   "voxel_um": 9.362,
+   "shape_zyx": [
+    16920,
+    8169,
+    8169
+   ],
+   "reserved_z": [
+    11280,
+    16920
+   ],
+   "reserved_third_at_official_control_points": {
+    "median_vox": 193.7,
+    "p90_vox": 496.7,
+    "max_vox": 848.5,
+    "median_mm": 1.814,
+    "p90_mm": 4.65,
+    "max_mm": 7.944,
+    "n": 18
+   },
+   "reserved_third_dense_32vox": {
+    "median_vox": 200.3,
+    "p90_vox": 924.0,
+    "max_vox": 1064.8,
+    "median_mm": 1.876,
+    "p90_mm": 8.65,
+    "max_mm": 9.969,
+    "n": 177
+   },
+   "whole_scroll_at_official_control_points": {
+    "median_vox": 347.7,
+    "p90_vox": 715.1,
+    "max_vox": 1009.8,
+    "median_mm": 3.255,
+    "p90_mm": 6.695,
+    "max_mm": 9.453,
+    "n": 49
+   },
+   "reserved_third_normal_sign_agreement_pct": 96.25,
+   "sign_agreement_pixels": 36262,
+   "predicted_json": "PHerc0826.json",
+   "predicted_control_points": 265
+  },
+  {
+   "scroll": "PHerc1203",
+   "voxel_um": 9.362,
+   "shape_zyx": [
+    18977,
+    6844,
+    6844
+   ],
+   "reserved_z": [
+    12651,
+    18977
+   ],
+   "reserved_third_at_official_control_points": {
+    "median_vox": 649.1,
+    "p90_vox": 1135.0,
+    "max_vox": 1279.8,
+    "median_mm": 6.077,
+    "p90_mm": 10.626,
+    "max_mm": 11.981,
+    "n": 47
+   },
+   "reserved_third_dense_32vox": {
+    "median_vox": 673.5,
+    "p90_vox": 1160.8,
+    "max_vox": 1283.7,
+    "median_mm": 6.305,
+    "p90_mm": 10.867,
+    "max_mm": 12.018,
+    "n": 198
+   },
+   "whole_scroll_at_official_control_points": {
+    "median_vox": 479.0,
+    "p90_vox": 1001.5,
+    "max_vox": 1279.8,
+    "median_mm": 4.484,
+    "p90_mm": 9.376,
+    "max_mm": 11.981,
+    "n": 131
+   },
+   "reserved_third_normal_sign_agreement_pct": 90.17,
+   "sign_agreement_pixels": 57063,
+   "predicted_json": "PHerc1203.json",
+   "predicted_control_points": 297
+  }
+ ],
+ "mean_reserved_third_sign_agreement_pct": 92.04,
+ "min_reserved_third_sign_agreement_pct": 86.03,
+ "target_98_met_all": false
+}

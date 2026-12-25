@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+runs/
+chunk_cache/
+*.zarr/
+.pytest_cache/
+.DS_Store
