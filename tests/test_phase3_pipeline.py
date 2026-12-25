@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import ast
 import json
+import subprocess
 import sys
 import tempfile
 import time
@@ -179,6 +180,44 @@ def test_5_umbilicus_auto_and_roi() -> dict:
         }
 
 
+def test_6_sheet3d_autorient_unwrapper() -> dict:
+    """v1.2.0: synthetic CPU smoke test of the 3D-normal auto-orienting unwrapper, figures, diagnostic numbers."""
+    root = PKG_DIR
+    script_rel, fig_dir, diag_rel = "unwrap_local_sheet_3d.py", "assets", "benchmarks/diag_root_cause_and_outer_rois.json"
+    import ast, os
+    script = root / script_rel
+    forbidden = {"trimesh", "open3d", "pymeshlab", "vtk", "pyvista", "tifxyz"}
+    for node in ast.walk(ast.parse(script.read_text())):
+        names = [a.name for a in node.names] if isinstance(node, ast.Import) else (
+            [node.module] if isinstance(node, ast.ImportFrom) and node.module else [])
+        for nm in names:
+            assert nm.split(".")[0].lower() not in forbidden, f"mesh dependency imported: {nm}"
+    assert "/disk/" not in script.read_text(), "machine-local absolute path left in unwrapper"
+    r = subprocess.run([sys.executable, str(script), "--smoke-test"], capture_output=True, text=True,
+                       env={**os.environ, "CUDA_VISIBLE_DEVICES": ""})
+    assert r.returncode == 0 and "SMOKE_TEST_PASS" in r.stdout, f"smoke test failed:\n{r.stdout}\n{r.stderr}"
+    smoke = [ln for ln in r.stdout.splitlines() if ln.startswith("[SMOKE OK]")]
+    h = subprocess.run([sys.executable, str(script), "--help"], capture_output=True, text=True)
+    assert h.returncode == 0 and "--umbilicus" in h.stdout and "--out-dir" in h.stdout
+    readme = (root / "README.md").read_text()
+    figs = ("PHerc0800_peak4_methodA.png", "PHerc0125_peak2_methodA.png",
+            "PHerc0268_modeXY_peak1.png", "PHerc0813_modeZS_peak1.png")
+    for f in figs:
+        raw = (root / fig_dir / f).read_bytes()
+        assert raw[:8] == b"\x89PNG\r\n\x1a\n" and len(raw) > 50_000, f"Invalid PNG {f}"
+        assert f"{fig_dir}/{f}" in readme, f"README.md does not embed {fig_dir}/{f}"
+    d = json.loads((root / diag_rel).read_text())
+    stds = {c["name"].split()[0].split("_")[0]: c["std_nz"] for c in d["ct_stats"]}
+    for k, v in {"PHerc0841": 44.2, "PHerc0800": 28.01, "PHerc0125": 34.29, "PHerc0268": 29.42, "PHerc0813": 40.64}.items():
+        assert abs(stds[k] - v) < 1e-6, f"{k} std_nz {stds[k]} != {v}"
+        assert f"{v:.2f}" in readme, f"README.md missing std {v:.2f} for {k}"
+    for sid, rp98, pct in (("PHerc0800", 3868.8, 13.2), ("PHerc0125", 3177.7, 16.1), ("PHerc0813", 2950.3, 17.4)):
+        o = d["outer_rois"][sid]
+        assert abs(o["r_p98"] - rp98) < 1e-6 and abs(o["prev_roi_halfwidth_pct_of_rp98"] - pct) < 1e-6
+        assert f"{rp98:.1f}" in readme and f"{pct:.1f}%" in readme, f"README.md missing radius numbers for {sid}"
+    return {"status": "PASS", "smoke": smoke, "figures_checked": len(figs), "diagnostic": diag_rel}
+
+
 def main() -> None:
     tests = [
         test_1_static_ast_zero_mesh_guard,
@@ -186,6 +225,7 @@ def main() -> None:
         test_3_checkpoint_guards,
         test_4_reserved_third_z_ranges,
         test_5_umbilicus_auto_and_roi,
+        test_6_sheet3d_autorient_unwrapper,
     ]
     results = {}
     all_pass = True
