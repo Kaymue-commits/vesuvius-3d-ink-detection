@@ -1,0 +1,156 @@
+{
+  "input": "legal4 PHerc1667_256_c25_12_6, origin zyx [3200,1536,768], with umbilicus",
+  "whole_volume_input": "zarr group, array 0",
+  "z_range_input": "standalone zarr array; z 64:192",
+  "gpu": "GPU1, env -u HIP_VISIBLE_DEVICES ROCR_VISIBLE_DEVICES=1, alongside Batch 14 gate and lane job",
+  "free_vram_before_runs": [
+    "[GPU1] free=18.52 GiB",
+    "[GPU1] free=18.78 GiB"
+  ],
+  "runs": [
+    {
+      "saved": "pred_full.zarr",
+      "shape": [
+        256,
+        256,
+        256
+      ],
+      "dtype": "float16",
+      "min": 0.0,
+      "max": 0.521484375,
+      "elapsed_sec": 63.3,
+      "peak_vram_allocated_gib": 8.219,
+      "model": "track2_package_final (v2, f4_csub_b05_nms4)",
+      "continuous": true,
+      "thresholded": false,
+      "origin_zyx": [
+        3200,
+        1536,
+        768
+      ],
+      "z_range": [
+        0,
+        256
+      ],
+      "umbilicus_used": true
+    },
+    {
+      "saved": "pred_z.zarr",
+      "shape": [
+        128,
+        256,
+        256
+      ],
+      "dtype": "float16",
+      "min": 0.0,
+      "max": 0.521484375,
+      "elapsed_sec": 66.6,
+      "peak_vram_allocated_gib": 8.219,
+      "model": "track2_package_final (v2, f4_csub_b05_nms4)",
+      "continuous": true,
+      "thresholded": false,
+      "origin_zyx": [
+        3200,
+        1536,
+        768
+      ],
+      "z_range": [
+        64,
+        192
+      ],
+      "umbilicus_used": true
+    }
+  ],
+  "wall_seconds_including_startup_and_io": {
+    "whole_volume": 70,
+    "z_range": 73
+  },
+  "outputs": {
+    "whole_volume": {
+      "shape": [
+        256,
+        256,
+        256
+      ],
+      "dtype": "float16",
+      "finite": true,
+      "unique_values": 13781,
+      "attrs": {
+        "continuous": true,
+        "model": "track2_package_final (v2, f4_csub_b05_nms4)",
+        "origin_zyx": [
+          3200,
+          1536,
+          768
+        ],
+        "thresholded": false,
+        "umbilicus_used": true,
+        "z_range": [
+          0,
+          256
+        ]
+      }
+    },
+    "z_range": {
+      "shape": [
+        128,
+        256,
+        256
+      ],
+      "dtype": "float16",
+      "finite": true,
+      "unique_values": 12892,
+      "attrs": {
+        "continuous": true,
+        "model": "track2_package_final (v2, f4_csub_b05_nms4)",
+        "origin_zyx": [
+          3200,
+          1536,
+          768
+        ],
+        "thresholded": false,
+        "umbilicus_used": true,
+        "z_range": [
+          64,
+          192
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "whole_vs_batch14_legal4_cache_v2": {
+      "max_abs_diff": 0.003867119550704956,
+      "mean_abs_diff": 1.3073140618432966e-05,
+      "pearson_correlation": 0.9999991909551803,
+      "fraction_abs_diff_gt_0.01": 0.0
+    },
+    "z_range_vs_batch14_legal4_cache_v2": {
+      "max_abs_diff": 0.003622978925704956,
+      "mean_abs_diff": 1.6136541516976208e-05,
+      "pearson_correlation": 0.999999207486599,
+      "fraction_abs_diff_gt_0.01": 0.0
+    },
+    "whole_vs_frozen_package_cli_full": {
+      "max_abs_diff": 0.010498046875,
+      "mean_abs_diff": 1.4122794787851944e-05,
+      "pearson_correlation": 0.9999990131657194,
+      "fraction_abs_diff_gt_0.01": 5.960464477539063e-08
+    },
+    "z_range_vs_frozen_package_cli_z": {
+      "max_abs_diff": 0.002685546875,
+      "mean_abs_diff": 1.455704585850981e-05,
+      "pearson_correlation": 0.9999992555039318,
+      "fraction_abs_diff_gt_0.01": 0.0
+    },
+    "z_range_vs_bundle_whole": {
+      "max_abs_diff": 0.002197265625,
+      "mean_abs_diff": 1.550239834813283e-05,
+      "pearson_correlation": 0.9999992094326186,
+      "fraction_abs_diff_gt_0.01": 0.0
+    }
+  },
+  "exact": {
+    "whole_equals_frozen_package_cli_full": false,
+    "z_range_equals_frozen_package_cli_z": false
+  }
+}

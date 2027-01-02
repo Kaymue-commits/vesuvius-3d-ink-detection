@@ -1,0 +1,13 @@
+# Tested environment: Python 3.12.3, torch 2.10.0+rocm7.0 on AMD Radeon PRO W7900D (gpu8).
+# Full pinned environment: requirements.lock.txt
+torch
+numpy
+scipy
+zarr>=2.18,<3
+numcodecs
+dynamic_network_architectures
+pillow
+tifffile
+tqdm
+# koine_machines and vesuvius from https://github.com/ScrollPrize/villa (MIT), commit 47a9c37f6f8e99afdab47bb46ad425aa726f5dc0
+#   pip install -e <villa>/ink-detection

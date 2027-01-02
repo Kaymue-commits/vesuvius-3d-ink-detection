@@ -1,0 +1,39 @@
+{
+  "note": "Bundle smoke tests run on gpu8 CPU only (GPU1 was occupied by the running Batch 14 Stage-A gate). Test input: legal PHerc0814 cube 128^3 c32_29_17.",
+  "checksum_verification": "passed (3 checkpoints, frozen package files, vendored pretrained_common.py)",
+  "whole_volume_with_umbilicus": {
+    "output": "pred_umb.zarr",
+    "shape": [
+      128,
+      128,
+      128
+    ],
+    "dtype": "float16",
+    "elapsed_sec_cpu": 38.4
+  },
+  "z_range_without_umbilicus": {
+    "output": "pred_noumb_z32_96.zarr",
+    "shape": [
+      64,
+      128,
+      128
+    ],
+    "z_range": [
+      32,
+      96
+    ],
+    "elapsed_sec_cpu": 37
+  },
+  "z_range_without_umbilicus_vs_whole_with_umbilicus": {
+    "max_abs_diff": 0.0000152587890625,
+    "mean_abs_diff": 1.4551915228366852e-11
+  },
+  "whole_with_umbilicus_vs_batch14_gpu_legal4_cache_v2": {
+    "max_abs_diff": 0.1319492757320404,
+    "mean_abs_diff": 0.0006017001578584313,
+    "correlation": 0.9970295578729548,
+    "fraction_abs_diff_gt_0.01": 0.002124786376953125,
+    "comment": "CPU vs GPU numerical difference; the frozen package GPU equality tests are in reports/track2_package_final_report.json"
+  },
+  "not_tested": "See verification_gpu.json for later GPU and zarr-input tests."
+}

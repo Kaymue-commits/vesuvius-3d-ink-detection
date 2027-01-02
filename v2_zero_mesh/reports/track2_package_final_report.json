@@ -1,0 +1,84 @@
+{
+  "package_dir": "/disk/ssd1/scrollprize-bot/gpu01_queue/outputs/batch14_0102/track2_package_final",
+  "frozen_variant": "v2",
+  "all_tests_passed": true,
+  "tests": {
+    "1_checksums": {
+      "pass": true,
+      "n_files": 8,
+      "cli_returncode": 0
+    },
+    "2_single_crop_equality": {
+      "pass": true,
+      "max_abs_diff": 0.010627001523971558,
+      "mean_abs_diff": 1.3805855815007817e-05,
+      "selection_cache_256_max_abs_diff": 0.010926514863967896,
+      "repeat_jitter": 0.010673582553863525,
+      "reference_repeat_jitter": 0.011275112628936768,
+      "tolerance": 0.02818778157234192,
+      "reference": "original frozen v2/v3 packages",
+      "selection_cache_128_max_abs_diff": 0.0015360713005065918
+    },
+    "3_full_coverage": {
+      "pass": true,
+      "tested_volume_shape": [
+        384,
+        256,
+        256
+      ],
+      "min_weight_sum": 0.008999999612569809,
+      "weight_grid_384_cubed_min": 0.008999999612569809,
+      "output_min": 0.0,
+      "output_max": 0.4631481170654297,
+      "unique_sampled_values": 137405
+    },
+    "4_z_range_equality": {
+      "pass": true,
+      "whole_vs_z100_300_max_abs_diff": 0.0001220703125,
+      "cli_whole_vs_z64_192_max_abs_diff": 0.000244140625,
+      "cli_whole_vs_single_crop_max_abs_diff": 0.0021941661834716797,
+      "cli_output_dtype": "float16",
+      "tolerance": 0.001
+    },
+    "5_static_compliance": {
+      "pass": true,
+      "forbidden_hits": []
+    },
+    "6_incrop_only_m7": {
+      "pass": true,
+      "runtime_calls": [
+        {
+          "shape": [
+            128,
+            128,
+            128
+          ],
+          "equals_current_crop": true
+        }
+      ],
+      "static_calls": [
+        [
+          "m7_model",
+          "m7_stats",
+          "work",
+          "device"
+        ]
+      ],
+      "m7_max_abs_diff": 0.0
+    }
+  },
+  "timing": {
+    "sec_per_256_crop": 45.04,
+    "repeat_sec_per_256_crop": 38.5,
+    "peak_vram_allocated_gib": 8.221,
+    "peak_vram_reserved_gib": 14.453,
+    "peak_vram_allocated_including_overlap_volume_gib": 8.221
+  },
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.10.0+rocm7.0",
+    "numpy": "2.2.0",
+    "scipy": "1.18.1",
+    "gpu": "AMD Radeon PRO W7900D"
+  }
+}

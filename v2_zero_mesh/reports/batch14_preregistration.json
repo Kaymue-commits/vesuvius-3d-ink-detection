@@ -1,0 +1,55 @@
+{
+  "batch": "Batch 14",
+  "registered_at": "2027-01-01T23:21:19.299Z",
+  "registered_before_run": true,
+  "data": "All 14 legal4 volumes, same tiling, border50_ramp80 crop weights and aggregation as Batch 13c. Aggregate = mean over volumes within each scroll, then equal mean over scrolls. No 0841 data used for selection.",
+  "candidate": {
+    "name": "blend70v2_30v3",
+    "formula": "Per raw crop: P = 0.70 * P_v2 + 0.30 * P_v3, where P_v2 is completed f4_csub_b05_nms4 output and P_v3 is completed blend_sig3m7f_w07_f4 output. No additional postprocessing. Float32 linear combination; crop accumulation divided by sum of v2 border50_ramp80 weights; saved as continuous float16 without thresholding."
+  },
+  "acceptance": {
+    "macro4_auc": {
+      "minimum": 0.76042,
+      "rule": "4-scroll AUC(recto_mean_pm2) >= 0.76242 - 0.002"
+    },
+    "macro3_recto_share": {
+      "minimum": 0.5532,
+      "rule": "3-scroll 256^3+ recto_share >= 0.5332 + 0.02"
+    },
+    "fragmentation": {
+      "rule": "Pooled fragmentation <= 1.10 * v2 fragmentation measured in the same run",
+      "max_ratio": 1.1
+    }
+  },
+  "fragmentation_definition": {
+    "patches": "All 14 legal4 volumes are fixed patches. Use the same interior GT support points as the legal AUC (at least 4 voxels from every boundary).",
+    "render": "At each such point compute the mean prediction at offsets -2, 0, +2 along the legal GT normal (polarity -1). Project to one 2D plane: choose, separately for each volume and identically for all methods, the coordinate axis along which the fixed support occupies the most projected pixels; ties choose the lowest axis index. Each projected pixel is the maximum over fixed support points on that ray.",
+    "threshold": "For each method and volume, mark a supported pixel when its value is strictly greater than the 90th percentile of that method's values on all supported projected pixels, and greater than 0. Threshold is for measurement only; package outputs remain continuous.",
+    "components": "Legal annotation masks are sparsely sampled. Use 2D positions of marked pixels and join two marked pixels if their row and column differences are both at most 2; count connected components of this relation (implemented by labeling, equivalently via graph connected components). No prediction values outside the fixed support are used. All components count, including single-pixel components.",
+    "normalization": "Per volume: number of components / number of projected pixels containing GT ink within the fixed support. Aggregate = sum of component counts over all 14 volumes / sum of GT ink pixel counts. Lower is less fragmented.",
+    "notes": "If no projected ink pixels exist in a volume, exclude that volume from this metric only."
+  },
+  "report_only": {
+    "three_scroll_auc": "Report whether 3-scroll 256^3+ AUC >= baseline 0.77227; not a gate."
+  },
+  "optional_variant": {
+    "condition": "Only if blend70v2_30v3 fails at least one acceptance condition. One variant, same gates, no grid.",
+    "name": "blend70v2_30v3_tangential075",
+    "definition": "Within the v3 branch, smooth only w_sig3_t6_m7f before mixing it with v2 and before the final contrast subtraction. Apply two sequential separable Gaussian filters (sigma=0.75 voxel, radius 2, normalized weights) along two orthonormal tangent directions of the in-crop m7 normal. Directions: cross the normal with the coordinate axis having the smallest absolute component, normalize; second direction = normal cross first. Border padding. Then repeat the unchanged v3 formula and final 0.70*v2 + 0.30*v3_smoothed."
+  },
+  "selection": "If the blend passes all three gates, freeze it; else if the optional variant passes all three, freeze the variant; else freeze v2. Freeze as track2_package_final. No parameter changes after the 0841 gate.",
+  "gate_0841": {
+    "run": "Exactly once on the frozen final package after package tests. Historical Batch 6 gate files remain untouched.",
+    "protocol": "Adapt job_0101_b6_0841_gate.py to the frozen package without changing its historical output directory. Use a single gate run consisting of (a) the frozen package on the same 10 saved 0841 boxes for the comparable acceptance metrics, and (b) the original Stage-A gate windows and score_band_dict for historical reporting.",
+    "checks": {
+      "recto_share": "10-box unweighted mean recto_share > 0.4276",
+      "w02_bleed": "w02 (+18 neighbour mean / recto mean) < 0.99042",
+      "auc": "10-box unweighted mean AUC(recto_mean_pm2), dropping non-finite samples as in Batch 12/13c, must satisfy abs(AUC-0.80361) < abs(AUC-0.77232)",
+      "coverage_and_edges": "All 10 boxes produced with expected shapes; every output voxel finite, within [0,1], and fully covered; no loss of finite coverage relative to v2 on the same evaluated 0841 points; original Stage-A masks fully covered. Visual inspection of w00/w01/w02 must show no newly missing regions and no visible crop-edge seams or edge artefacts beyond those present in v2."
+    },
+    "legacy_gate": "Original Batch 6 promotion criteria (point_auc > 0.80656, slab_pct >= 40, nbr_pct <= 25, min_seg_delta >= -0.005) are reported separately; Batch 14 acceptance uses the four checks specified for this batch.",
+    "if_fallback_v2": "If v2 is frozen, run the same single gate on v2; strict improvement over v2 is not expected for identical v2 output. Report the literal checks and note this.",
+    "failure": "Do not change parameters or rerun the gate after seeing results. Report failure honestly.",
+    "caveat": "0841 has been inspected repeatedly; the gate is a final audit, weaker than an independent held-out test."
+  }
+}

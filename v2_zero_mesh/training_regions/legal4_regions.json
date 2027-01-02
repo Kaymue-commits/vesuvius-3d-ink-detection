@@ -1,0 +1,1526 @@
+{
+  "coordinate_system": "voxel coordinates (z,y,x) of the listed source volume at its native resolution; each cube is 128^3 voxels",
+  "regions": [
+    {
+      "region": "PHerc1667_256_c25_12_6",
+      "scroll": "PHerc1667",
+      "volume": "https://dl.ash2txt.org/full-scrolls/Scroll4/PHerc1667.volpkg/volumes_zarr/20231117161658.zarr",
+      "shape_zyx": [
+        256,
+        256,
+        256
+      ],
+      "start_zyx_inclusive": [
+        3200,
+        1536,
+        768
+      ],
+      "end_zyx_exclusive": [
+        3456,
+        1792,
+        1024
+      ],
+      "n_128_cubes": 8,
+      "ink_voxels_in_cubes": 3897,
+      "supervision_voxels_in_cubes": 7764,
+      "cubes": [
+        {
+          "cube_index_zyx": [
+            25,
+            12,
+            6
+          ],
+          "origin_zyx": [
+            3200,
+            1536,
+            768
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            25,
+            12,
+            7
+          ],
+          "origin_zyx": [
+            3200,
+            1536,
+            896
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            25,
+            13,
+            6
+          ],
+          "origin_zyx": [
+            3200,
+            1664,
+            768
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            25,
+            13,
+            7
+          ],
+          "origin_zyx": [
+            3200,
+            1664,
+            896
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            26,
+            12,
+            6
+          ],
+          "origin_zyx": [
+            3328,
+            1536,
+            768
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            26,
+            12,
+            7
+          ],
+          "origin_zyx": [
+            3328,
+            1536,
+            896
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            26,
+            13,
+            6
+          ],
+          "origin_zyx": [
+            3328,
+            1664,
+            768
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            26,
+            13,
+            7
+          ],
+          "origin_zyx": [
+            3328,
+            1664,
+            896
+          ],
+          "voxel_um": 7.91
+        }
+      ],
+      "used_for": "model selection / validation of post-processing only (legal4); not used to train any weights"
+    },
+    {
+      "region": "PHerc0139_256_c35_21_32",
+      "scroll": "PHerc0139",
+      "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr",
+      "shape_zyx": [
+        256,
+        256,
+        256
+      ],
+      "start_zyx_inclusive": [
+        4480,
+        2688,
+        4096
+      ],
+      "end_zyx_exclusive": [
+        4736,
+        2944,
+        4352
+      ],
+      "n_128_cubes": 8,
+      "ink_voxels_in_cubes": 2400,
+      "supervision_voxels_in_cubes": 5069,
+      "cubes": [
+        {
+          "cube_index_zyx": [
+            35,
+            21,
+            32
+          ],
+          "origin_zyx": [
+            4480,
+            2688,
+            4096
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            35,
+            21,
+            33
+          ],
+          "origin_zyx": [
+            4480,
+            2688,
+            4224
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            35,
+            22,
+            32
+          ],
+          "origin_zyx": [
+            4480,
+            2816,
+            4096
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            35,
+            22,
+            33
+          ],
+          "origin_zyx": [
+            4480,
+            2816,
+            4224
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            36,
+            21,
+            32
+          ],
+          "origin_zyx": [
+            4608,
+            2688,
+            4096
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            36,
+            21,
+            33
+          ],
+          "origin_zyx": [
+            4608,
+            2688,
+            4224
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            36,
+            22,
+            32
+          ],
+          "origin_zyx": [
+            4608,
+            2816,
+            4096
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            36,
+            22,
+            33
+          ],
+          "origin_zyx": [
+            4608,
+            2816,
+            4224
+          ],
+          "voxel_um": 9.362
+        }
+      ],
+      "used_for": "model selection / validation of post-processing only (legal4); not used to train any weights"
+    },
+    {
+      "region": "PHerc0009B_256_c54_34_34",
+      "scroll": "PHerc0009B",
+      "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr",
+      "shape_zyx": [
+        256,
+        256,
+        256
+      ],
+      "start_zyx_inclusive": [
+        6912,
+        4352,
+        4352
+      ],
+      "end_zyx_exclusive": [
+        7168,
+        4608,
+        4608
+      ],
+      "n_128_cubes": 8,
+      "ink_voxels_in_cubes": 839,
+      "supervision_voxels_in_cubes": 2219,
+      "cubes": [
+        {
+          "cube_index_zyx": [
+            54,
+            34,
+            34
+          ],
+          "origin_zyx": [
+            6912,
+            4352,
+            4352
+          ],
+          "voxel_um": 8.64
+        },
+        {
+          "cube_index_zyx": [
+            54,
+            34,
+            35
+          ],
+          "origin_zyx": [
+            6912,
+            4352,
+            4480
+          ],
+          "voxel_um": 8.64
+        },
+        {
+          "cube_index_zyx": [
+            54,
+            35,
+            34
+          ],
+          "origin_zyx": [
+            6912,
+            4480,
+            4352
+          ],
+          "voxel_um": 8.64
+        },
+        {
+          "cube_index_zyx": [
+            54,
+            35,
+            35
+          ],
+          "origin_zyx": [
+            6912,
+            4480,
+            4480
+          ],
+          "voxel_um": 8.64
+        },
+        {
+          "cube_index_zyx": [
+            55,
+            34,
+            34
+          ],
+          "origin_zyx": [
+            7040,
+            4352,
+            4352
+          ],
+          "voxel_um": 8.64
+        },
+        {
+          "cube_index_zyx": [
+            55,
+            34,
+            35
+          ],
+          "origin_zyx": [
+            7040,
+            4352,
+            4480
+          ],
+          "voxel_um": 8.64
+        },
+        {
+          "cube_index_zyx": [
+            55,
+            35,
+            34
+          ],
+          "origin_zyx": [
+            7040,
+            4480,
+            4352
+          ],
+          "voxel_um": 8.64
+        },
+        {
+          "cube_index_zyx": [
+            55,
+            35,
+            35
+          ],
+          "origin_zyx": [
+            7040,
+            4480,
+            4480
+          ],
+          "voxel_um": 8.64
+        }
+      ],
+      "used_for": "model selection / validation of post-processing only (legal4); not used to train any weights"
+    },
+    {
+      "region": "PHerc1667_384_c51_18_5",
+      "scroll": "PHerc1667",
+      "volume": "https://dl.ash2txt.org/full-scrolls/Scroll4/PHerc1667.volpkg/volumes_zarr/20231117161658.zarr",
+      "shape_zyx": [
+        384,
+        384,
+        384
+      ],
+      "start_zyx_inclusive": [
+        6528,
+        2304,
+        640
+      ],
+      "end_zyx_exclusive": [
+        6912,
+        2688,
+        1024
+      ],
+      "n_128_cubes": 27,
+      "ink_voxels_in_cubes": 5866,
+      "supervision_voxels_in_cubes": 17097,
+      "cubes": [
+        {
+          "cube_index_zyx": [
+            51,
+            18,
+            5
+          ],
+          "origin_zyx": [
+            6528,
+            2304,
+            640
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            51,
+            18,
+            6
+          ],
+          "origin_zyx": [
+            6528,
+            2304,
+            768
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            51,
+            18,
+            7
+          ],
+          "origin_zyx": [
+            6528,
+            2304,
+            896
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            51,
+            19,
+            5
+          ],
+          "origin_zyx": [
+            6528,
+            2432,
+            640
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            51,
+            19,
+            6
+          ],
+          "origin_zyx": [
+            6528,
+            2432,
+            768
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            51,
+            19,
+            7
+          ],
+          "origin_zyx": [
+            6528,
+            2432,
+            896
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            51,
+            20,
+            5
+          ],
+          "origin_zyx": [
+            6528,
+            2560,
+            640
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            51,
+            20,
+            6
+          ],
+          "origin_zyx": [
+            6528,
+            2560,
+            768
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            51,
+            20,
+            7
+          ],
+          "origin_zyx": [
+            6528,
+            2560,
+            896
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            52,
+            18,
+            5
+          ],
+          "origin_zyx": [
+            6656,
+            2304,
+            640
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            52,
+            18,
+            6
+          ],
+          "origin_zyx": [
+            6656,
+            2304,
+            768
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            52,
+            18,
+            7
+          ],
+          "origin_zyx": [
+            6656,
+            2304,
+            896
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            52,
+            19,
+            5
+          ],
+          "origin_zyx": [
+            6656,
+            2432,
+            640
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            52,
+            19,
+            6
+          ],
+          "origin_zyx": [
+            6656,
+            2432,
+            768
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            52,
+            19,
+            7
+          ],
+          "origin_zyx": [
+            6656,
+            2432,
+            896
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            52,
+            20,
+            5
+          ],
+          "origin_zyx": [
+            6656,
+            2560,
+            640
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            52,
+            20,
+            6
+          ],
+          "origin_zyx": [
+            6656,
+            2560,
+            768
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            52,
+            20,
+            7
+          ],
+          "origin_zyx": [
+            6656,
+            2560,
+            896
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            53,
+            18,
+            5
+          ],
+          "origin_zyx": [
+            6784,
+            2304,
+            640
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            53,
+            18,
+            6
+          ],
+          "origin_zyx": [
+            6784,
+            2304,
+            768
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            53,
+            18,
+            7
+          ],
+          "origin_zyx": [
+            6784,
+            2304,
+            896
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            53,
+            19,
+            5
+          ],
+          "origin_zyx": [
+            6784,
+            2432,
+            640
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            53,
+            19,
+            6
+          ],
+          "origin_zyx": [
+            6784,
+            2432,
+            768
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            53,
+            19,
+            7
+          ],
+          "origin_zyx": [
+            6784,
+            2432,
+            896
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            53,
+            20,
+            5
+          ],
+          "origin_zyx": [
+            6784,
+            2560,
+            640
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            53,
+            20,
+            6
+          ],
+          "origin_zyx": [
+            6784,
+            2560,
+            768
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            53,
+            20,
+            7
+          ],
+          "origin_zyx": [
+            6784,
+            2560,
+            896
+          ],
+          "voxel_um": 7.91
+        }
+      ],
+      "used_for": "model selection / validation of post-processing only (legal4); not used to train any weights"
+    },
+    {
+      "region": "PHerc1667_256_c35_20_14",
+      "scroll": "PHerc1667",
+      "volume": "https://dl.ash2txt.org/full-scrolls/Scroll4/PHerc1667.volpkg/volumes_zarr/20231117161658.zarr",
+      "shape_zyx": [
+        256,
+        256,
+        256
+      ],
+      "start_zyx_inclusive": [
+        4480,
+        2560,
+        1792
+      ],
+      "end_zyx_exclusive": [
+        4736,
+        2816,
+        2048
+      ],
+      "n_128_cubes": 8,
+      "ink_voxels_in_cubes": 3318,
+      "supervision_voxels_in_cubes": 4904,
+      "cubes": [
+        {
+          "cube_index_zyx": [
+            35,
+            20,
+            14
+          ],
+          "origin_zyx": [
+            4480,
+            2560,
+            1792
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            35,
+            20,
+            15
+          ],
+          "origin_zyx": [
+            4480,
+            2560,
+            1920
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            35,
+            21,
+            14
+          ],
+          "origin_zyx": [
+            4480,
+            2688,
+            1792
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            35,
+            21,
+            15
+          ],
+          "origin_zyx": [
+            4480,
+            2688,
+            1920
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            36,
+            20,
+            14
+          ],
+          "origin_zyx": [
+            4608,
+            2560,
+            1792
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            36,
+            20,
+            15
+          ],
+          "origin_zyx": [
+            4608,
+            2560,
+            1920
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            36,
+            21,
+            14
+          ],
+          "origin_zyx": [
+            4608,
+            2688,
+            1792
+          ],
+          "voxel_um": 7.91
+        },
+        {
+          "cube_index_zyx": [
+            36,
+            21,
+            15
+          ],
+          "origin_zyx": [
+            4608,
+            2688,
+            1920
+          ],
+          "voxel_um": 7.91
+        }
+      ],
+      "used_for": "model selection / validation of post-processing only (legal4); not used to train any weights"
+    },
+    {
+      "region": "PHerc0139_256_c35_30_29",
+      "scroll": "PHerc0139",
+      "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr",
+      "shape_zyx": [
+        256,
+        256,
+        256
+      ],
+      "start_zyx_inclusive": [
+        4480,
+        3840,
+        3712
+      ],
+      "end_zyx_exclusive": [
+        4736,
+        4096,
+        3968
+      ],
+      "n_128_cubes": 8,
+      "ink_voxels_in_cubes": 1817,
+      "supervision_voxels_in_cubes": 3848,
+      "cubes": [
+        {
+          "cube_index_zyx": [
+            35,
+            30,
+            29
+          ],
+          "origin_zyx": [
+            4480,
+            3840,
+            3712
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            35,
+            30,
+            30
+          ],
+          "origin_zyx": [
+            4480,
+            3840,
+            3840
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            35,
+            31,
+            29
+          ],
+          "origin_zyx": [
+            4480,
+            3968,
+            3712
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            35,
+            31,
+            30
+          ],
+          "origin_zyx": [
+            4480,
+            3968,
+            3840
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            36,
+            30,
+            29
+          ],
+          "origin_zyx": [
+            4608,
+            3840,
+            3712
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            36,
+            30,
+            30
+          ],
+          "origin_zyx": [
+            4608,
+            3840,
+            3840
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            36,
+            31,
+            29
+          ],
+          "origin_zyx": [
+            4608,
+            3968,
+            3712
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            36,
+            31,
+            30
+          ],
+          "origin_zyx": [
+            4608,
+            3968,
+            3840
+          ],
+          "voxel_um": 9.362
+        }
+      ],
+      "used_for": "model selection / validation of post-processing only (legal4); not used to train any weights"
+    },
+    {
+      "region": "PHerc0139_256_c36_27_33",
+      "scroll": "PHerc0139",
+      "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr",
+      "shape_zyx": [
+        256,
+        256,
+        256
+      ],
+      "start_zyx_inclusive": [
+        4608,
+        3456,
+        4224
+      ],
+      "end_zyx_exclusive": [
+        4864,
+        3712,
+        4480
+      ],
+      "n_128_cubes": 8,
+      "ink_voxels_in_cubes": 1427,
+      "supervision_voxels_in_cubes": 4288,
+      "cubes": [
+        {
+          "cube_index_zyx": [
+            36,
+            27,
+            33
+          ],
+          "origin_zyx": [
+            4608,
+            3456,
+            4224
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            36,
+            27,
+            34
+          ],
+          "origin_zyx": [
+            4608,
+            3456,
+            4352
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            36,
+            28,
+            33
+          ],
+          "origin_zyx": [
+            4608,
+            3584,
+            4224
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            36,
+            28,
+            34
+          ],
+          "origin_zyx": [
+            4608,
+            3584,
+            4352
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            37,
+            27,
+            33
+          ],
+          "origin_zyx": [
+            4736,
+            3456,
+            4224
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            37,
+            27,
+            34
+          ],
+          "origin_zyx": [
+            4736,
+            3456,
+            4352
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            37,
+            28,
+            33
+          ],
+          "origin_zyx": [
+            4736,
+            3584,
+            4224
+          ],
+          "voxel_um": 9.362
+        },
+        {
+          "cube_index_zyx": [
+            37,
+            28,
+            34
+          ],
+          "origin_zyx": [
+            4736,
+            3584,
+            4352
+          ],
+          "voxel_um": 9.362
+        }
+      ],
+      "used_for": "model selection / validation of post-processing only (legal4); not used to train any weights"
+    },
+    {
+      "region": "PHerc0009B_256_c52_32_28",
+      "scroll": "PHerc0009B",
+      "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr",
+      "shape_zyx": [
+        256,
+        256,
+        256
+      ],
+      "start_zyx_inclusive": [
+        6656,
+        4096,
+        3584
+      ],
+      "end_zyx_exclusive": [
+        6912,
+        4352,
+        3840
+      ],
+      "n_128_cubes": 8,
+      "ink_voxels_in_cubes": 322,
+      "supervision_voxels_in_cubes": 2390,
+      "cubes": [
+        {
+          "cube_index_zyx": [
+            52,
+            32,
+            28
+          ],
+          "origin_zyx": [
+            6656,
+            4096,
+            3584
+          ],
+          "voxel_um": 8.64
+        },
+        {
+          "cube_index_zyx": [
+            52,
+            32,
+            29
+          ],
+          "origin_zyx": [
+            6656,
+            4096,
+            3712
+          ],
+          "voxel_um": 8.64
+        },
+        {
+          "cube_index_zyx": [
+            52,
+            33,
+            28
+          ],
+          "origin_zyx": [
+            6656,
+            4224,
+            3584
+          ],
+          "voxel_um": 8.64
+        },
+        {
+          "cube_index_zyx": [
+            52,
+            33,
+            29
+          ],
+          "origin_zyx": [
+            6656,
+            4224,
+            3712
+          ],
+          "voxel_um": 8.64
+        },
+        {
+          "cube_index_zyx": [
+            53,
+            32,
+            28
+          ],
+          "origin_zyx": [
+            6784,
+            4096,
+            3584
+          ],
+          "voxel_um": 8.64
+        },
+        {
+          "cube_index_zyx": [
+            53,
+            32,
+            29
+          ],
+          "origin_zyx": [
+            6784,
+            4096,
+            3712
+          ],
+          "voxel_um": 8.64
+        },
+        {
+          "cube_index_zyx": [
+            53,
+            33,
+            28
+          ],
+          "origin_zyx": [
+            6784,
+            4224,
+            3584
+          ],
+          "voxel_um": 8.64
+        },
+        {
+          "cube_index_zyx": [
+            53,
+            33,
+            29
+          ],
+          "origin_zyx": [
+            6784,
+            4224,
+            3712
+          ],
+          "voxel_um": 8.64
+        }
+      ],
+      "used_for": "model selection / validation of post-processing only (legal4); not used to train any weights"
+    },
+    {
+      "region": "PHerc0814_128_c32_29_17",
+      "scroll": "PHerc0814",
+      "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr",
+      "shape_zyx": [
+        128,
+        128,
+        128
+      ],
+      "start_zyx_inclusive": [
+        4096,
+        3712,
+        2176
+      ],
+      "end_zyx_exclusive": [
+        4224,
+        3840,
+        2304
+      ],
+      "n_128_cubes": 1,
+      "ink_voxels_in_cubes": 571,
+      "supervision_voxels_in_cubes": 772,
+      "cubes": [
+        {
+          "cube_index_zyx": [
+            32,
+            29,
+            17
+          ],
+          "origin_zyx": [
+            4096,
+            3712,
+            2176
+          ],
+          "voxel_um": 9.362
+        }
+      ],
+      "used_for": "model selection / validation of post-processing only (legal4); not used to train any weights"
+    },
+    {
+      "region": "PHerc0814_128_c30_30_16",
+      "scroll": "PHerc0814",
+      "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr",
+      "shape_zyx": [
+        128,
+        128,
+        128
+      ],
+      "start_zyx_inclusive": [
+        3840,
+        3840,
+        2048
+      ],
+      "end_zyx_exclusive": [
+        3968,
+        3968,
+        2176
+      ],
+      "n_128_cubes": 1,
+      "ink_voxels_in_cubes": 477,
+      "supervision_voxels_in_cubes": 666,
+      "cubes": [
+        {
+          "cube_index_zyx": [
+            30,
+            30,
+            16
+          ],
+          "origin_zyx": [
+            3840,
+            3840,
+            2048
+          ],
+          "voxel_um": 9.362
+        }
+      ],
+      "used_for": "model selection / validation of post-processing only (legal4); not used to train any weights"
+    },
+    {
+      "region": "PHerc0814_128_c28_24_12",
+      "scroll": "PHerc0814",
+      "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr",
+      "shape_zyx": [
+        128,
+        128,
+        128
+      ],
+      "start_zyx_inclusive": [
+        3584,
+        3072,
+        1536
+      ],
+      "end_zyx_exclusive": [
+        3712,
+        3200,
+        1664
+      ],
+      "n_128_cubes": 1,
+      "ink_voxels_in_cubes": 467,
+      "supervision_voxels_in_cubes": 640,
+      "cubes": [
+        {
+          "cube_index_zyx": [
+            28,
+            24,
+            12
+          ],
+          "origin_zyx": [
+            3584,
+            3072,
+            1536
+          ],
+          "voxel_um": 9.362
+        }
+      ],
+      "used_for": "model selection / validation of post-processing only (legal4); not used to train any weights"
+    },
+    {
+      "region": "PHerc0814_128_c33_29_17",
+      "scroll": "PHerc0814",
+      "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr",
+      "shape_zyx": [
+        128,
+        128,
+        128
+      ],
+      "start_zyx_inclusive": [
+        4224,
+        3712,
+        2176
+      ],
+      "end_zyx_exclusive": [
+        4352,
+        3840,
+        2304
+      ],
+      "n_128_cubes": 1,
+      "ink_voxels_in_cubes": 436,
+      "supervision_voxels_in_cubes": 613,
+      "cubes": [
+        {
+          "cube_index_zyx": [
+            33,
+            29,
+            17
+          ],
+          "origin_zyx": [
+            4224,
+            3712,
+            2176
+          ],
+          "voxel_um": 9.362
+        }
+      ],
+      "used_for": "model selection / validation of post-processing only (legal4); not used to train any weights"
+    },
+    {
+      "region": "PHerc0814_128_c29_26_13",
+      "scroll": "PHerc0814",
+      "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr",
+      "shape_zyx": [
+        128,
+        128,
+        128
+      ],
+      "start_zyx_inclusive": [
+        3712,
+        3328,
+        1664
+      ],
+      "end_zyx_exclusive": [
+        3840,
+        3456,
+        1792
+      ],
+      "n_128_cubes": 1,
+      "ink_voxels_in_cubes": 426,
+      "supervision_voxels_in_cubes": 731,
+      "cubes": [
+        {
+          "cube_index_zyx": [
+            29,
+            26,
+            13
+          ],
+          "origin_zyx": [
+            3712,
+            3328,
+            1664
+          ],
+          "voxel_um": 9.362
+        }
+      ],
+      "used_for": "model selection / validation of post-processing only (legal4); not used to train any weights"
+    },
+    {
+      "region": "PHerc0814_128_c30_28_14",
+      "scroll": "PHerc0814",
+      "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr",
+      "shape_zyx": [
+        128,
+        128,
+        128
+      ],
+      "start_zyx_inclusive": [
+        3840,
+        3584,
+        1792
+      ],
+      "end_zyx_exclusive": [
+        3968,
+        3712,
+        1920
+      ],
+      "n_128_cubes": 1,
+      "ink_voxels_in_cubes": 401,
+      "supervision_voxels_in_cubes": 673,
+      "cubes": [
+        {
+          "cube_index_zyx": [
+            30,
+            28,
+            14
+          ],
+          "origin_zyx": [
+            3840,
+            3584,
+            1792
+          ],
+          "voxel_um": 9.362
+        }
+      ],
+      "used_for": "model selection / validation of post-processing only (legal4); not used to train any weights"
+    }
+  ]
+}

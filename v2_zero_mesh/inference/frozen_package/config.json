@@ -1,0 +1,103 @@
+{
+  "package_name": "track2_package_final",
+  "frozen_date": "2027-01-02",
+  "selected_on": "legal4 only (Batch 14 preregistration)",
+  "recipe": {
+    "readers": {
+      "v3": 0.65,
+      "v4": 0.35
+    },
+    "postproc": {
+      "type": "relu_gamma",
+      "threshold": 0.25,
+      "gamma": 1.5
+    },
+    "tta_mode": "rot4",
+    "polarity": -1,
+    "mode": "wls",
+    "stride_w": 2,
+    "wb_sigma": 1.5,
+    "wb_trunc": 3
+  },
+  "localisation_postproc": {
+    "name": "f4_csub_b05_nms4",
+    "formula": "clip(ens65 - 0.5 * mean(ens65 sampled at +-18 vox along in-crop m7 normal), 0) * exp(-0.5*(d_peak/4)^2)",
+    "m7": "surface_m7_nnunet fold_0, patch 128, stride 96, computed per crop",
+    "normal": "structure tensor of gaussian(m7, 1.5), oriented radially outward by umbilicus",
+    "d_peak": "signed distance along normal to nearest m7 ridge within +-8 vox, parabolic refinement",
+    "applied": "per crop before blending"
+  },
+  "tiling": {
+    "crop_size": 256,
+    "stride": 128,
+    "weight_mode": "border50_ramp80",
+    "border_zero_vox": 50,
+    "ramp_full_vox": 80,
+    "outer_boundary_fallback": 0.0001,
+    "empty_crop_thresh": 0.01
+  },
+  "runtime": {
+    "batch_size": 32,
+    "oom_backoff_min_batch": 4,
+    "precision_ckpt": "float16"
+  },
+  "weights": {
+    "v3": "/disk/ssd1/scrollprize-bot/models/reader-v3/reader-v3.pth",
+    "v4": "/disk/ssd1/scrollprize-bot/models/reader-v4/reader-v4.pth",
+    "m7": "/disk/ssd1/scrollprize-bot/models/surface_m7_nnunet/fold_0/checkpoint_best.pth"
+  },
+  "compliance": {
+    "max_crop_size": 256,
+    "external_mesh_used": false,
+    "cross_crop_state_used": false,
+    "reader_v3_ft0800_used": false,
+    "eval_scroll_tuning": false,
+    "one_shot_0841_gate_consumed": false,
+    "m7_in_crop_only": true
+  },
+  "frozen_variant": "v2",
+  "v2_formula": "clip(ens65 - 0.5 * mean(ens65 sampled at +-18 vox along in-crop m7 normal), 0) * exp(-0.5*(d_peak/4)^2)",
+  "v3_formula": "bl = 0.7 * m7_guided_wls(wb_sigma=3.0, wb_trunc=6, m7_floor=0.25+0.75*m7) + 0.3 * pkg_v2; pred = clip(bl - 0.5 * bl_pm18, 0) * exp(-0.5 * (d_peak / 4.0)^2)",
+  "formula": "clip(ens65 - 0.5 * mean(ens65 sampled at +-18 vox along in-crop m7 normal), 0) * exp(-0.5*(d_peak/4)^2)",
+  "output": {
+    "dtype": "float16",
+    "continuous": true,
+    "thresholded": false,
+    "range": [
+      0,
+      1
+    ],
+    "key": "pred"
+  },
+  "legal4_metrics": {
+    "macro3_256_auc_mean_pm2": 0.77263,
+    "macro4_auc_mean_pm2": 0.76244,
+    "macro3_256_recto_share": 0.5332,
+    "macro3_256_min_ratio_all": 3.2011,
+    "fragmentation": 0.17673027627456564,
+    "fragmentation_components": 3723,
+    "fragmentation_ink_pixels": 21066,
+    "per_scroll": {
+      "PHerc1667": {
+        "auc_mean_pm2": 0.70351,
+        "recto_share": 0.506,
+        "min_ratio_all": 2.8692
+      },
+      "PHerc0139": {
+        "auc_mean_pm2": 0.78228,
+        "recto_share": 0.6777,
+        "min_ratio_all": 5.1643
+      },
+      "PHerc0009B": {
+        "auc_mean_pm2": 0.83211,
+        "recto_share": 0.4158,
+        "min_ratio_all": 1.5697
+      },
+      "PHerc0814": {
+        "auc_mean_pm2": 0.73188,
+        "recto_share": 0.5359,
+        "min_ratio_all": 7.383
+      }
+    }
+  }
+}

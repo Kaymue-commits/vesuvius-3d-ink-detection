@@ -1,0 +1,59 @@
+{
+  "checked_at": "2027-01-02 Beijing time",
+  "trained_by_us": false,
+  "statement": "All three checkpoints are frozen third-party pretrained weights. We did not train or fine-tune any weights for this submission.",
+  "checkpoints": {
+    "reader-v3": {
+      "role": "ink reader, ensemble weight 0.65",
+      "local_path_gpu8": "/disk/ssd1/scrollprize-bot/models/reader-v3/reader-v3.pth",
+      "bundle_path": "weights/reader-v3/reader-v3.pth",
+      "sha256": "ea405417450abd8ace1b8ff79ebce3adb646c5e48ab95da46844d77efe984d8a",
+      "bytes": 138379659,
+      "source": "https://huggingface.co/domenicor046/reader-v3",
+      "source_revision": "aee1d64bced4eb35546348f3d276b9e2a0b99c46",
+      "license": "MIT",
+      "license_evidence": "Model card metadata license: mit; README says 'MIT licence. Author: Domenico Russo.'",
+      "sha256_matches_source": true
+    },
+    "reader-v4": {
+      "role": "ink reader, ensemble weight 0.35",
+      "local_path_gpu8": "/disk/ssd1/scrollprize-bot/models/reader-v4/reader-v4.pth",
+      "bundle_path": "weights/reader-v4/reader-v4.pth",
+      "sha256": "d3bf96b910916d0a9653aaaf11d6033cbc17b3db32c0130a56084917fab8fecb",
+      "bytes": 138383307,
+      "source": "https://huggingface.co/domenicor046/reader-v4",
+      "source_revision": "56c942feb458384fc0c7848934f67f3c6d393aaf",
+      "license": "MIT",
+      "license_evidence": "Model card metadata license: mit; README says 'Code and checkpoint: MIT.'",
+      "sha256_matches_source": true
+    },
+    "surface_m7_nnunet": {
+      "role": "in-crop surface probability used for sheet normals and ridge distance",
+      "local_path_gpu8": "/disk/ssd1/scrollprize-bot/models/surface_m7_nnunet/fold_0/checkpoint_best.pth",
+      "bundle_path": "weights/surface_m7_nnunet/fold_0/checkpoint_best.pth",
+      "sha256": "17465b77591b794638e671f1a9f79c4cf1e79821f302e6fc235e3725e5da7d7e",
+      "bytes": 820473701,
+      "source": "https://huggingface.co/scrollprize/surface_m7_nnunet",
+      "source_revision": "cd83ccf7e1d58b70bd9074a9a7e158cd2c894f20",
+      "license": "Apache-2.0 (as declared by the uploader)",
+      "license_evidence": "Model card metadata license: apache-2.0. The card also says: 'Released here under Apache-2.0 to match the other Scroll Prize surface models. If the original authors specify different terms, those govern.' The original authors are the 1st-place team of the Kaggle Vesuvius Challenge - Surface Detection competition; their own terms were not separately verified.",
+      "sha256_matches_source": true,
+      "auxiliary_files": {
+        "plans.json": {
+          "sha256": "5358b6973982815b727384d8ed3d6ef86db047c07ff00d85f8ae390f07c49fbc",
+          "included": true
+        },
+        "dataset.json": {
+          "sha256": "19b98ea3ce06e35f45afe0bb256d94f889af6b87a037e7024762c4eb5c3eb15e",
+          "included": true
+        }
+      }
+    }
+  },
+  "download": [
+    "hf download domenicor046/reader-v3 reader-v3.pth --local-dir weights/reader-v3",
+    "hf download domenicor046/reader-v4 reader-v4.pth --local-dir weights/reader-v4",
+    "hf download scrollprize/surface_m7_nnunet --local-dir weights/surface_m7_nnunet"
+  ],
+  "prize_note": "The 3D Ink Detection Prize page explicitly lists reader-v3, reader-v4 and the m7 surface prediction model as allowed pretrained models: https://scrollprize.org/prizes"
+}
